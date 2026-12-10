@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/EcoQuest/Scenes/Splash.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/EcoQuest/Scenes/MainMenu.unity
+    guid: 07dccc26689b54c46b96f68c4e77bcf0
+  - enabled: 0
+    path: Assets/EcoQuest/Scenes/Dashboard.unity
+    guid: 7b86ce08a2f527445bfe64c46b5f806e
+  - enabled: 0
+    path: Assets/EcoQuest/Scenes/EcoWorld.unity
+    guid: 1216c82587aab7f4e859b0c24b4cbaf7
+  - enabled: 0
+    path: Assets/EcoQuest/Scenes/WasteSorting.unity
+    guid: 7dc99f101fbcb4f4ba92e5a329195c8e
+  - enabled: 0
+    path: Assets/EcoQuest/Scenes/EcoQuiz.unity
+    guid: 4a7c3d306f0bebd4bb87e176dbb5bee1
+  - enabled: 1
+    path: Assets/EcoQuest/Scenes/ARLearning.unity
+    guid: 395a1c7ff02ae8742916388a13b4b6b1
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 19e102108d9aca644b37b87a07af2133,
+      type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 93655a3236119ee40bd308400ea60c6e,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 5af3bcd4005944e49b63626a7202c9de,
+      type: 2}
