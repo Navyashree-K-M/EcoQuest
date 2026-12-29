@@ -1147,13 +1147,15 @@ MonoBehaviour:
   progressText: {fileID: 1177147959}
   completionText: {fileID: 653041687}
   startButton: {fileID: 407160822}
-  targetWasteCount: 5
+  targetWasteCount: 6
   collectedWasteCategories: 01000000010000000000000001000000
   collectedWasteNames:
-  - Plastic Bottle
   - Paper Carton
-  - Food Waste
   - Disposable Cup
+  - Food Waste
+  - Plastic Bottle
+  - Battery
+  - UsedMask
 --- !u!4 &372176194
 Transform:
   m_ObjectHideFlags: 0
@@ -6229,7 +6231,9 @@ MonoBehaviour:
   - {fileID: 3578400882238469496, guid: 7da9c73d4320bbc4db9bd84f83fc98d1, type: 3}
   - {fileID: 1716473971424622820, guid: 4bd1223e397c71648a2aaf940cc26cba, type: 3}
   - {fileID: 7319067363934685211, guid: 90438a1a1be42ec458f0c69d426ddcb5, type: 3}
-  spawnCount: 5
+  - {fileID: 5329118484000220028, guid: 55de7bc5bf67a404586dcaf32496e848, type: 3}
+  - {fileID: 2392081948525127337, guid: 1cd29c11ec07de64ba59a9cf03701cc5, type: 3}
+  spawnCount: 6
 --- !u!4 &2065800045
 Transform:
   m_ObjectHideFlags: 0

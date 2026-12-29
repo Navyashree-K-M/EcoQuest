@@ -17,12 +17,13 @@ public class WasteSpawner : MonoBehaviour
     private bool hasSpawned = false;
 
     private Vector3[] spawnPositions =
-    {
+    {  
         new Vector3(-0.20f, 0f, 0.15f),
         new Vector3(0f, 0f, 0.15f),
         new Vector3(0.20f, 0f, 0.15f),
-        new Vector3(-0.10f, 0f, -0.15f),
-        new Vector3(0.10f, 0f, -0.15f)
+        new Vector3(-0.20f, 0f, -0.15f),
+        new Vector3(0f, 0f, -0.15f),
+        new Vector3(0.20f, 0f, -0.15f)
     };
 
     void Update()

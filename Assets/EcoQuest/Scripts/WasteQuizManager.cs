@@ -27,12 +27,15 @@ public class WasteQuizManager : MonoBehaviour
     private bool answered = false;
 
     private string[] questions =
-    {
+{
         "Which bin should a plastic bottle be placed in?",
         "Which category does food waste belong to?",
         "How should a paper carton be disposed of?",
         "Which is a better alternative to disposable cups?",
-        "What should you do before recycling a plastic bottle?"
+        "What should you do before recycling a plastic bottle?",
+        "Which bin should a used battery go in?",
+        "In this game, which bin is for a used mask?",
+        "Why should batteries stay out of normal waste?"
     };
 
     private string[,] options =
@@ -41,10 +44,15 @@ public class WasteQuizManager : MonoBehaviour
         { "Dry Waste", "Wet Waste", "Hazardous", "Special" },
         { "Wet Bin", "Red Bin", "Dry Paper Recycling", "Yellow Bin" },
         { "Plastic Cup", "Reusable Cup", "Paper Waste", "No Cup" },
-        { "Fill it with water", "Burn it", "Empty and clean it", "Throw it anywhere" }
+        { "Fill it with water", "Burn it", "Empty and clean it", "Throw it anywhere" },
+        { "Green Bin", "Blue Bin", "Red Bin", "Yellow Bin" },
+        { "Yellow Bin", "Blue Bin", "Green Bin", "Red Bin" },
+        { "Too light", "Looks untidy", "Made of paper", "Leaks chemicals" }
     };
 
-    private int[] correctAnswers = { 0, 1, 2, 1, 2 };
+    private int[] correctAnswers = { 0, 1, 2, 1, 2, 2, 0, 3 };
+
+    
 
     void Start()
     {
@@ -147,7 +155,7 @@ public class WasteQuizManager : MonoBehaviour
     void UpdateScore()
     {
         if (scoreText != null)
-            scoreText.text = "Quiz Score: " + score + "/5";
+            scoreText.text = "Quiz Score: " + score + "/" + questions.Length;
     }
 
     void ShowFinalResult()
@@ -155,10 +163,10 @@ public class WasteQuizManager : MonoBehaviour
         questionText.text = "QUIZ COMPLETED!";
 
         feedbackText.text =
-            "Your final score: " + score + "/5";
+            "Your final score: " + score + "/" + questions.Length;
 
         scoreText.text =
-            "FINAL SCORE: " + score + "/5";
+            "FINAL SCORE: " + score + "/" + questions.Length;
 
         foreach (Button button in answerButtons)
             button.gameObject.SetActive(false);
@@ -172,13 +180,13 @@ public class WasteQuizManager : MonoBehaviour
         if (resultEcoPointsText != null && sortingManager != null)
         {
             resultEcoPointsText.text =
-                "Eco Points: " + sortingManager.totalEcoPoints + "/50";
+                "Eco Points: " + sortingManager.totalEcoPoints + "/60";
         }
 
         if (resultQuizScoreText != null)
         {
             resultQuizScoreText.text =
-                "Quiz Score: " + score + "/5";
+                "Quiz Score: " + score + "/" + questions.Length;
         }
 
         if (resultMessageText != null)

@@ -93,6 +93,31 @@ public class WasteEducationUI : MonoBehaviour
                     "ECO TIP:\n" +
                     "Choose reusable cups and straws instead.";
                 break;
+            case "Battery":
+                educationContent.text =
+                    "MATERIAL: METALS AND CHEMICALS\n\n" +
+                    "ENVIRONMENTAL IMPACT:\n" +
+                    "Thrown-away batteries can leak harmful chemicals " +
+                    "into soil and water.\n\n" +
+                    "CORRECT DISPOSAL:\n" +
+                    "Keep batteries separate. Put them in the hazardous " +
+                    "waste bin or give them to an e-waste collection point.\n\n" +
+                    "ECO TIP:\n" +
+                    "Use rechargeable batteries where possible.";
+                break;
+
+            case "Used Mask":
+                educationContent.text =
+                    "MATERIAL: MIXED FIBRES AND PLASTIC\n\n" +
+                    "ENVIRONMENTAL IMPACT:\n" +
+                    "Littered masks can spread germs, trap animals " +
+                    "and break into microplastics.\n\n" +
+                    "CORRECT DISPOSAL:\n" +
+                    "Wrap it in paper and put it in the special waste bin. " +
+                    "Never recycle it.\n\n" +
+                    "ECO TIP:\n" +
+                    "Wash your hands after throwing it away.";
+                break;
 
             default:
                 educationContent.text =
