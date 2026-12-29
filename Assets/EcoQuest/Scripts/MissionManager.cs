@@ -35,6 +35,9 @@ public class MissionManager : MonoBehaviour
             return;
 
         started = true;
+        // Start with an empty inventory
+        collectedWasteNames.Clear();
+        collectedWasteCategories.Clear();
 
         if (startButton != null)
             startButton.interactable = false;

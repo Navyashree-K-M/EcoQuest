@@ -105,6 +105,10 @@ public class WasteSortingManager : MonoBehaviour
 
     void ShowCompletionScreen()
     {
+        // Save the points so the Dashboard can show them
+        PlayerPrefs.SetInt("EcoPoints",
+            PlayerPrefs.GetInt("EcoPoints", 0) + totalEcoPoints);
+        PlayerPrefs.Save();
         if (finalPointsText != null)
         {
             finalPointsText.text =

@@ -8,10 +8,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/EcoQuest/Scenes/MainMenu.unity
     guid: 07dccc26689b54c46b96f68c4e77bcf0
-  - enabled: 0
+  - enabled: 1
     path: Assets/EcoQuest/Scenes/Dashboard.unity
     guid: 7b86ce08a2f527445bfe64c46b5f806e
-  - enabled: 0
+  - enabled: 1
     path: Assets/EcoQuest/Scenes/EcoWorld.unity
     guid: 1216c82587aab7f4e859b0c24b4cbaf7
   - enabled: 0
