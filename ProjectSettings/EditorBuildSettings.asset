@@ -17,7 +17,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/EcoQuest/Scenes/WasteSorting.unity
     guid: 7dc99f101fbcb4f4ba92e5a329195c8e
-  - enabled: 0
+  - enabled: 1
     path: Assets/EcoQuest/Scenes/EcoQuiz.unity
     guid: 4a7c3d306f0bebd4bb87e176dbb5bee1
   - enabled: 1
