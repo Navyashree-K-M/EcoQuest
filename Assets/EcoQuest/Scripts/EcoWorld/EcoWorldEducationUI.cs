@@ -56,4 +56,12 @@ public class EcoWorldEducationUI : MonoBehaviour
             bodyText.text = "Not quite. " + current.problem + "\n\nTry again.";
         }
     }
+    public void ShowMessage(string title, string message)
+    {
+        titleText.text = title;
+        bodyText.text = message;
+        buttonA.gameObject.SetActive(false);
+        buttonB.gameObject.SetActive(false);
+        panel.SetActive(true);
+    }
 }

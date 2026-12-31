@@ -17,17 +17,30 @@ public class EcoObject : MonoBehaviour, IPointerClickHandler
     public EcoWorldEducationUI educationUI;
     public EcoWorldScoreManager scoreManager;
     public int points = 10;
-
+    public Transform player;
+    public float useDistance = 1.5f;
     private bool completed;
     public bool IsCompleted => completed;
 
     // Unity calls this when the object is clicked or touched.
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (!completed)
+        if (completed) return;
+
+        if (player != null)
         {
-            educationUI.Show(this);
+            // Measure along the floor, ignoring height
+            Vector3 gap = transform.position - player.position;
+            gap.y = 0;
+
+            if (gap.magnitude > useDistance)
+            {
+                educationUI.ShowMessage(objectName, "Walk closer to use this.");
+                return;
+            }
         }
+
+        educationUI.Show(this);
     }
 
     // Called when the student picks the correct action.
