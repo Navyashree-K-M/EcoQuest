@@ -19,6 +19,7 @@ public class EcoObject : MonoBehaviour, IPointerClickHandler
     public int points = 10;
 
     private bool completed;
+    public bool IsCompleted => completed;
 
     // Unity calls this when the object is clicked or touched.
     public void OnPointerClick(PointerEventData eventData)

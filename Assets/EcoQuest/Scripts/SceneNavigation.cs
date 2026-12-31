@@ -8,4 +8,8 @@ public class SceneNavigation : MonoBehaviour
     {
         SceneManager.LoadScene("MainMenu");
     }
+    public void OpenEcoQuiz()
+    {
+        SceneManager.LoadScene("EcoQuiz");
+    }
 }
