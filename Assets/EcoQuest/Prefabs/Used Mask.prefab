@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 3775142386724717674}
   - component: {fileID: 5610867411682979141}
   m_Layer: 0
-  m_Name: UsedMask
+  m_Name: Used Mask
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

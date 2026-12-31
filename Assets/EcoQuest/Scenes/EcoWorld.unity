@@ -1427,7 +1427,7 @@ PrefabInstance:
     - target: {fileID: 5561516917440898805, guid: 3222c843ba7dbec4da9aee7e32631748,
         type: 3}
       propertyPath: m_Name
-      value: ReusableBottle
+      value: Reusable Bottle
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3702,7 +3702,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   objectName: Desk Lamp
   problem: This lamp is on although nobody is using it
-  correctAction: Swich it off
+  correctAction: Switch it off
   wrongAction: Leave it on
   benefit: Switching off unused lights saves electricity.
   wasteEffect: {fileID: 1077694967}
